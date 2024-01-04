@@ -14,24 +14,24 @@
 
 ### Check content in terminal with function print ()
 
-`print (variable_string)`
+`print (variable_string)` -> **palabra**
 
-`print (variable_numero)`
+`print (variable_numero)` -> **4**
 
-`print (variable_decimal)`
+`print (variable_decimal)` -> **4.5**
 
-`print (variable_complex)`
+`print (variable_complex)` -> **5j**
 
-`print (variable_boolean)`
+`print (variable_boolean)` -> **True**
 
 ### Check type of var in terminal with function type()
 
-`print (type(variable_string))`
+`print (type(variable_string))` -> **<class 'str'>**
 
-`print (type(variable_numero))`
+`print (type(variable_numero))` -> **<class 'int'>**
 
-`print (type (variable_decimal))`
+`print (type (variable_decimal))` - **><class 'float'>**
 
-`print(type (variable_complex))`
+`print(type (variable_complex))` -> **<class 'complex'>**
 
-`print (type(variable_boolean))`
+`print (type(variable_boolean))` -> **<class 'bool'>**
