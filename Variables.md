@@ -24,6 +24,10 @@
 
 `print (variable_boolean)` -> **True**
 
+
+`print (variable_numero, variable_string)` -> **4 palabra**
+
+
 ### Check type of var in terminal with function type()
 
 `print (type(variable_string))` -> **<class 'str'>**
@@ -35,3 +39,7 @@
 `print(type (variable_complex))` -> **<class 'complex'>**
 
 `print (type(variable_boolean))` -> **<class 'bool'>**
+
+
+
+
