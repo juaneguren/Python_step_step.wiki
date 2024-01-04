@@ -43,5 +43,17 @@
 `print (type(variable_boolean))` -> **<class 'bool'>**
 
 
+### function len () for strings
+
+`print(len(variable_string))` -> **7**
+
+### function len () for other type forced with str()
+
+`print(len(str(variable_numero)))`-> **1**
+
+`print(len(str(variable_boolean)))` -> **4**
+
+`print(len(str(variable_decimal)))` -> **3**
+
 
 
