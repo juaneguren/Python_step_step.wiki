@@ -1,21 +1,37 @@
-### declaración de variables
+### declaration of variables
 
-* > variable_string = "palabra"
-* > variable_numero = 4
-* > variable_decimal = 4.5
-* > variable_boolean = True
+`variable_string = "palabra"`
+
+`variable_numero = 4`
+
+`variable_decimal = 4.5`
+
+`variable_complex = 5j`
+
+`variable_boolean = True`
 
 
-### Comprobar en terminal contenido
 
-* > print (variable_string)
-* > print (variable_numero)
-* > print (variable_decimal)
-* > print (variable_boolean)
+### Check content in terminal with function print ()
 
-### Comprobar en terminal tipo de dato
+`print (variable_string)`
 
-* > print (type(variable_string))
-* > print (type(variable_numero))
-* > print (type (variable_decimal))
-* > print (type(variable_boolean))
+`print (variable_numero)`
+
+`print (variable_decimal)`
+
+`print (variable_complex)`
+
+`print (variable_boolean)`
+
+### Check type of var in terminal with function type()
+
+`print (type(variable_string))`
+
+`print (type(variable_numero))`
+
+`print (type (variable_decimal))`
+
+`print(type (variable_complex))`
+
+`print (type(variable_boolean))`
