@@ -56,4 +56,14 @@
 `print(len(str(variable_decimal)))` -> **3**
 
 
+### function input ()
+
+`nombre = input("¿cual es tu nombre?:\n")`
+
+`edad = input("¿cual es tu edad?:\n")`
+
+`print ( "tu nombre es: " , nombre)`
+
+`print ( "tu edad es: " , edad)`
+
 
