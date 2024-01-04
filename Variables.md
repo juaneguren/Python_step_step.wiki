@@ -24,6 +24,8 @@
 
 `print (variable_boolean)` -> **True**
 
+### concatenation
+
 `print (variable_numero, variable_string)` -> **4 palabra**
 
 `print (variable_numero, "y", variable_string)` -> **4 y palabra**
