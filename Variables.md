@@ -24,9 +24,9 @@
 
 `print (variable_boolean)` -> **True**
 
-
 `print (variable_numero, variable_string)` -> **4 palabra**
 
+`print (variable_numero, "y", variable_string)` -> **4 y palabra**
 
 ### Check type of var in terminal with function type()
 
