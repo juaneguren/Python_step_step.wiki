@@ -1,8 +1,8 @@
 ### declaración de variables
 
-* >  variable_string = "palabra"
-* >  variable_numero = 4
-* >  variable_decimal = 4.5
+* > variable_string = "palabra"
+* > variable_numero = 4
+* > variable_decimal = 4.5
 * > variable_boolean = True
 
 
